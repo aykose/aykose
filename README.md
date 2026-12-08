@@ -40,7 +40,7 @@ Découverte des environnements Windows et Linux/Unix, de l'automatisation et du 
 | Projet | Domaine | Description |
 |---|---|---|
 | [**Job scheduler**](https://github.com/aykose/jobscheduler) *(en cours)* | `devops / automatisation` | Ordonnanceur de jobs en Python inspiré des outils d'exploitation en entreprise, avec un serveur MCP prévu pour le piloter en langage naturel. |
-| **Reconstruction de CFG** *(projet de recherche, groupe)* | `reverse / analyse binaire` | Algorithme Python résolvant les branchements indirects imbriqués pour reconstruire le graphe de flot de contrôle de binaires sur mesure, sur 3 architectures (x86, ARM, RISC-V). |
+| [**Reconstruction de CFG**](https://github.com/wjghandour/CFGnestedF2026) *(projet de recherche, groupe)* | `reverse / analyse binaire` | Algorithme Python résolvant les branchements indirects imbriqués pour reconstruire le graphe de flot de contrôle de binaires sur mesure, sur 3 architectures (x86, ARM, RISC-V). |
 | [**LLM red-teaming lab**](https://github.com/aykose/llm-redteaming-lab) | `IA / red team` | Outil automatisant 38 payloads de prompt injection et de jailbreak (7 familles d'attaque) contre un LLM local (Ollama, Llama 3.2) pour évaluer ses garde-fous. |
 | [**Analyse statique Mirai/Gafgyt**](https://github.com/aykose/mirai-gafgyt-static-analysis) | `reverse / malware` | Reverse engineering statique d'un échantillon réel de malware IoT en environnement isolé (REMnux, Ghidra) : identification du C2 et de 6 modules d'attaque DDoS. |
 | [**Chiffrement Vigenère étendu**](https://github.com/aykose/Algorithme-de-chiffrement-Vigen-re) | `crypto` | Algorithme de chiffrement basé sur Vigenère, avec stéganographie, randomisation de clé et calcul de l'entropie de Shannon. |
